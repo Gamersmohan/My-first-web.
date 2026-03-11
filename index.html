@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ludo Mini Game</title>
+<style>
+
+body{
+font-family: Arial;
+text-align:center;
+background:#f4f4f4;
+}
+
+.board{
+display:grid;
+grid-template-columns: repeat(8,50px);
+grid-gap:5px;
+justify-content:center;
+margin-top:20px;
+}
+
+.cell{
+width:50px;
+height:50px;
+background:white;
+border:1px solid black;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.red{background:red;color:white;}
+.blue{background:blue;color:white;}
+
+button{
+padding:10px 20px;
+font-size:18px;
+margin-top:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>🎲 Ludo Mini Game</h1>
+
+<h2 id="turn">Turn: Red</h2>
+
+<button onclick="rollDice()">Roll Dice</button>
+
+<h3 id="dice">Dice: -</h3>
+
+<div class="board"
